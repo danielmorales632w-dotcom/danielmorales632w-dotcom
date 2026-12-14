@@ -1,4 +1,4 @@
-# Hola, soy Daniel 👋
+# Hola, soy Daniel 
 
 Estudiante de Ingeniería en Sistemas en Guatemala, con experiencia técnica en planta industrial como Técnico de Automatización y Soporte. Desarrollo soluciones prácticas: páginas y aplicaciones web, automatizaciones con Python y herramientas que se pueden desplegar con Docker.
 
@@ -10,7 +10,7 @@ Estudiante de Ingeniería en Sistemas en Guatemala, con experiencia técnica en 
 - **DevOps:** Git · GitHub Actions · Docker
 - **Sistemas:** Windows · Linux (Ubuntu) · redes LAN/WAN
 
-## 📂 Proyectos
+##  Proyectos
 
 ### [ClassFocus](https://github.com/falucerol-arch/ClassFocus) — proyecto en equipo
 Plataforma web para supervisar clases y evaluaciones virtuales con detección facial en el navegador (MediaPipe), clases en vivo con WebRTC y API en Node.js/Express con PostgreSQL. Presentada en la Expo de la Universidad San Pablo de Guatemala.
