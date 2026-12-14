@@ -2,7 +2,7 @@
 
 Estudiante de Ingeniería en Sistemas en Guatemala, con experiencia técnica en planta industrial como Técnico de Automatización y Soporte. Desarrollo soluciones prácticas: páginas y aplicaciones web, automatizaciones con Python y herramientas que se pueden desplegar con Docker.
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 - **Lenguajes:** Python · JavaScript · SQL
 - **Web:** React · Vite · Node.js · Express
