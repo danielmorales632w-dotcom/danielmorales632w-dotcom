@@ -12,6 +12,11 @@ Estudiante de Ingeniería en Sistemas en Guatemala, con experiencia técnica en 
 
 ##  Proyectos
 
+### [Bot de WhatsApp para agendar citas](https://github.com/danielmorales632w-dotcom/whatsapp-bot-citas)
+Bot para negocios que atienden con cita: muestra servicios y precios, ofrece solo horarios libres, agenda, permite cancelar, avisa al encargado y pasa la conversación a una persona cuando hace falta. Usa la API oficial de WhatsApp Cloud e incluye un simulador web para probarlo sin cuenta de Meta. Se adapta a otro negocio editando un solo archivo de configuración.
+
+`Node.js` `Express` `WhatsApp Cloud API` `Docker` `node:test`
+
 ### [ClassFocus](https://github.com/falucerol-arch/ClassFocus) — proyecto en equipo
 Plataforma web para supervisar clases y evaluaciones virtuales con detección facial en el navegador (MediaPipe), clases en vivo con WebRTC y API en Node.js/Express con PostgreSQL. Presentada en la Expo de la Universidad San Pablo de Guatemala.
 
