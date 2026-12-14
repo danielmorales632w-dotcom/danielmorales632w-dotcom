@@ -4,11 +4,11 @@ Estudiante de Ingeniería en Sistemas en Guatemala, con experiencia técnica en 
 
 ## 🛠️ Tecnologías
 
-**Lenguajes:** Python · JavaScript · SQL
-**Web:** React · Vite · Node.js · Express
-**Datos:** PostgreSQL · Pandas · Matplotlib
-**DevOps:** Git · GitHub Actions · Docker
-**Sistemas:** Windows · Linux (Ubuntu) · redes LAN/WAN
+- **Lenguajes:** Python · JavaScript · SQL
+- **Web:** React · Vite · Node.js · Express
+- **Datos:** PostgreSQL · Pandas · Matplotlib
+- **DevOps:** Git · GitHub Actions · Docker
+- **Sistemas:** Windows · Linux (Ubuntu) · redes LAN/WAN
 
 ## 📂 Proyectos
 
